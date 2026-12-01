@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071713">
+  <meta name="description" content="Green Smart Manufacturing — dashboard simulasi dan optimasi sistem industri.">
+  <title>Green Smart Manufacturing | Industrial Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#">
+        <span class="brand-mark"><span></span><span></span><span></span></span>
+        <span><b>GREEN<span class="brand-light">CORE</span></b><small>SMART MANUFACTURING</small></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="nav">
+        <button class="nav-item active" data-page="overview"><i>◫</i> Overview</button>
+        <button class="nav-item" data-page="factory"><i>▦</i> Factory simulation</button>
+        <button class="nav-item" data-page="energy"><i>ϟ</i> Energy monitoring</button>
+        <button class="nav-item" data-page="optimization"><i>⌘</i> Optimization center</button>
+        <button class="nav-item" data-page="experiments"><i>⌁</i> Experiment lab</button>
+      </nav>
+      <div class="side-label">SYSTEM</div>
+      <nav class="nav">
+        <button class="nav-item" data-page="data"><i>▤</i> Data & parameters</button>
+        <button class="nav-item" data-page="about"><i>ⓘ</i> Project information</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="system-card"><span class="pulse"></span><div><b>Simulation engine</b><small>Demo mode · local data</small></div></div>
+        <div class="version">GSMS PLATFORM <span>v1.0.0</span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="Buka menu">☰</button>
+        <div class="breadcrumb">WORKSPACE <span>/</span> <b id="crumb">OVERVIEW</b></div>
+        <div class="top-actions"><span class="live-dot"></span><span class="top-status">LOCAL DEMO</span><div class="avatar">GS</div></div>
+      </header>
+
+      <section class="page active" id="page-overview">
+        <div class="page-heading">
+          <div><div class="eyebrow">INDUSTRIAL INTELLIGENCE PLATFORM</div><h1>Green Smart <em>Manufacturing</em></h1><p>Monitor, simulate, and optimize your end-to-end manufacturing system.</p></div>
+          <div class="date-chip"><span>◷</span> <span id="today">—</span></div>
+        </div>
+        <div class="hero-banner">
+          <div class="hero-copy"><div class="hero-tag"><span class="pulse"></span> DIGITAL FACTORY CONTROL</div><h2>Make production<br>work <em>smarter.</em></h2><p>Integrasikan aliran material, performa mesin, konsumsi energi, dan distribusi dalam satu ruang kendali.</p><button class="btn btn-primary" data-goto="factory">Explore factory <span>↗</span></button></div>
+          <div class="hero-graphic" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="factory-core"><div class="core-roof"></div><div class="core-building"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="core-base"></div></div>
+            <div class="node node-a">ϟ <small>ENERGY</small></div><div class="node node-b">▦ <small>PRODUCTION</small></div><div class="node node-c">↗ <small>LOGISTICS</small></div>
+            <div class="graphic-caption">CONNECTED INDUSTRIAL ECOSYSTEM <span>● ● ●</span></div>
+          </div>
+        </div>
+        <div class="section-title"><div><div class="eyebrow">LIVE PERFORMANCE</div><h2>System overview</h2></div><span class="muted tiny">Illustrative demo data</span></div>
+        <div class="kpi-grid">
+          <article class="kpi-card"><div class="kpi-top"><span>PRODUCTION OUTPUT</span><span class="kpi-icon">▦</span></div><strong id="kpiOutput">8,450</strong><small>units produced <b class="positive">+6.8%</b></small><div class="mini-bars"><i style="height:35%"></i><i style="height:52%"></i><i style="height:44%"></i><i style="height:69%"></i><i style="height:57%"></i><i style="height:83%"></i><i style="height:100%"></i></div></article>
+          <article class="kpi-card"><div class="kpi-top"><span>ENERGY CONSUMPTION</span><span class="kpi-icon">ϟ</span></div><strong id="kpiEnergy">1,280 <small>kWh</small></strong><small>total facility energy <b class="positive">−4.2%</b></small><div class="mini-bars energy-bars"><i style="height:80%"></i><i style="height:70%"></i><i style="height:74%"></i><i style="height:57%"></i><i style="height:63%"></i><i style="height:49%"></i><i style="height:40%"></i></div></article>
+          <article class="kpi-card"><div class="kpi-top"><span>MACHINE UTILIZATION</span><span class="kpi-icon">◴</span></div><strong id="kpiUtil">82<small>%</small></strong><small>average utilization <b class="positive">+2.1%</b></small><div class="progress"><span style="width:82%"></span></div><div class="progress-label"><span>0%</span><span>100%</span></div></article>
+          <article class="kpi-card"><div class="kpi-top"><span>DEFECT RATE</span><span class="kpi-icon">◇</span></div><strong id="kpiDefect">2.5<small>%</small></strong><small>quality rejection <b class="positive">−0.6%</b></small><div class="progress defect-progress"><span style="width:25%"></span></div><div class="progress-label"><span>0%</span><span>10%</span></div></article>
+        </div>
+        <div class="overview-grid">
+          <article class="panel flow-panel"><div class="panel-head"><div><div class="eyebrow">END-TO-END VALUE CHAIN</div><h3>Industrial flow</h3></div><span class="status-pill"><i></i> Connected</span></div>
+            <div class="flow-track">
+              <div class="flow-step"><div class="flow-icon">▣</div><b>Supplier</b><small>2 partners</small></div><div class="flow-line"><span></span></div>
+              <div class="flow-step"><div class="flow-icon">▤</div><b>Warehouse</b><small>Raw material</small></div><div class="flow-line"><span></span></div>
+              <div class="flow-step"><div class="flow-icon">⚙</div><b>Production</b><small>8 machines</small></div><div class="flow-line"><span></span></div>
+              <div class="flow-step"><div class="flow-icon">◇</div><b>Quality</b><small>2 stations</small></div><div class="flow-line"><span></span></div>
+              <div class="flow-step"><div class="flow-icon">▦</div><b>Packaging</b><small>1 line</small></div><div class="flow-line"><span></span></div>
+              <div class="flow-step"><div class="flow-icon">↗</div><b>Distribution</b><small>3 destinations</small></div>
+            </div>
+            <div class="flow-foot"><span><i class="legend-dot green"></i> Material flow</span><span><i class="legend-dot blue"></i> Information flow</span><span class="muted">Schematic representation</span></div>
+          </article>
+          <article class="panel machine-panel"><div class="panel-head"><div><div class="eyebrow">SHOP FLOOR</div><h3>Machine status</h3></div><button class="text-btn" data-goto="factory">View all ↗</button></div><div id="machineMini"></div></article>
+        </div>
+        <div class="bottom-grid">
+          <article class="panel"><div class="panel-head"><div><div class="eyebrow">ENERGY PROFILE</div><h3>Consumption by area</h3></div><span class="muted tiny">kWh · demo</span></div><div class="chart-wrap"><canvas id="overviewChart" height="190"></canvas></div></article>
+          <article class="panel insight-panel"><div class="panel-head"><div><div class="eyebrow">SYSTEM INSIGHT</div><h3>Optimization opportunity</h3></div><span class="insight-icon">✳</span></div><div class="insight-number">−12.4% <small>potential energy reduction</small></div><p>Idle energy and production sequencing are the first areas to investigate in the baseline model.</p><button class="btn btn-secondary" data-goto="optimization">Open optimization center <span>→</span></button></article>
+        </div>
+        <div class="disclaimer">DEMO ENVIRONMENT · Semua angka pada dashboard ini merupakan data ilustratif, bukan hasil pengukuran pabrik nyata.</div>
+      </section>
+
+      <section class="page" id="page-factory">
+        <div class="page-heading"><div><div class="eyebrow">DIGITAL TWIN / DISCRETE EVENT MODEL</div><h1>Factory <em>simulation</em></h1><p>Explore the production ecosystem and control a simplified demo simulation.</p></div><span class="status-pill"><i></i> Demo environment</span></div>
+        <div class="control-strip panel"><div><span class="eyebrow">SIMULATION CONTROL</span><b id="simStatus">Ready to simulate</b></div><div class="control-actions"><label class="field-inline">Production demand <select id="demandSelect"><option value="8000">8,000 units</option><option value="10000" selected>10,000 units</option><option value="12000">12,000 units</option></select></label><button class="btn btn-primary" id="runSim">▶ Run simulation</button><button class="btn btn-secondary" id="resetSim">↺ Reset</button></div></div>
+        <div class="factory-layout panel">
+          <div class="factory-topline"><span>FACTORY FLOOR · SCHEMATIC VIEW</span><span><i class="legend-dot green"></i> Active <i class="legend-dot amber"></i> Idle <i class="legend-dot red"></i> Maintenance</span></div>
+          <div class="factory-map">
+            <div class="zone supplier-zone"><label>01 / INBOUND</label><div class="truck">▰</div><b>Supplier dock</b><small>Raw material arrival</small></div>
+            <div class="route route-one"></div>
+            <div class="zone warehouse-zone"><label>02 / STORAGE</label><div class="rack"><i></i><i></i><i></i></div><b>Raw material</b><small>Warehouse A</small></div>
+            <div class="route route-two"></div>
+            <div class="production-zone"><label>03 / PRODUCTION FLOOR</label><div class="machine-grid" id="machineGrid"></div></div>
+            <div class="route route-three"></div>
+            <div class="zone qc-zone"><label>04 / QUALITY</label><div class="qc-symbol">◇</div><b>QC inspection</b><small>Pass / rework / scrap</small></div>
+            <div class="route route-four"></div>
+            <div class="zone pack-zone"><label>05 / PACKAGING</label><div class="pack-symbol">▥</div><b>Packaging line</b><small>Finished goods</small></div>
+            <div class="route route-five"></div>
+            <div class="zone dispatch-zone"><label>06 / OUTBOUND</label><div class="truck">▰</div><b>Dispatch dock</b><small>3 destinations</small></div>
+          </div>
+          <div class="factory-legend"><span>Model layout is conceptual and not to scale.</span><span id="simClock">Simulation time: 00:00</span></div>
+        </div>
+        <div class="kpi-grid compact-kpis"><article class="kpi-card"><div class="kpi-top"><span>COMPLETED</span><span class="kpi-icon">▦</span></div><strong id="simCompleted">0</strong><small>units</small></article><article class="kpi-card"><div class="kpi-top"><span>ENERGY USED</span><span class="kpi-icon">ϟ</span></div><strong id="simEnergy">0 <small>kWh</small></strong><small>estimated demo energy</small></article><article class="kpi-card"><div class="kpi-top"><span>IN PROCESS</span><span class="kpi-icon">◴</span></div><strong id="simWip">0</strong><small>work in progress</small></article><article class="kpi-card"><div class="kpi-top"><span>DEFECTS</span><span class="kpi-icon">◇</span></div><strong id="simDefects">0</strong><small>units</small></article></div>
+        <div class="disclaimer">Simulasi ini adalah demonstrator front-end berbasis parameter ilustratif. Belum terhubung dengan FlexSim atau model discrete-event tervalidasi.</div>
+      </section>
+
+      <section class="page" id="page-energy">
+        <div class="page-heading"><div><div class="eyebrow">ENERGY INTELLIGENCE</div><h1>Energy <em>monitoring</em></h1><p>Understand where energy is consumed across the industrial value chain.</p></div><span class="date-chip">UNIT · kWh</span></div>
+        <div class="kpi-grid"><article class="kpi-card"><div class="kpi-top"><span>TOTAL ELECTRICITY</span><span class="kpi-icon">ϟ</span></div><strong>1,280 <small>kWh</small></strong><small>Illustrative daily total</small></article><article class="kpi-card"><div class="kpi-top"><span>PRODUCTION SHARE</span><span class="kpi-icon">⚙</span></div><strong>59.4<small>%</small></strong><small>760 kWh estimated</small></article><article class="kpi-card"><div class="kpi-top"><span>WAREHOUSE SHARE</span><span class="kpi-icon">▤</span></div><strong>14.1<small>%</small></strong><small>180 kWh estimated</small></article><article class="kpi-card"><div class="kpi-top"><span>LOGISTICS SHARE</span><span class="kpi-icon">↗</span></div><strong>15.6<small>%</small></strong><small>200 kWh equivalent</small></article></div>
+        <div class="two-col"><article class="panel"><div class="panel-head"><div><div class="eyebrow">ENERGY DISTRIBUTION</div><h3>Consumption by subsystem</h3></div></div><div class="chart-wrap"><canvas id="energyChart" height="260"></canvas></div></article><article class="panel"><div class="panel-head"><div><div class="eyebrow">MACHINE ENERGY STATES</div><h3>Operating profile</h3></div></div><div class="state-list"><div><span class="state-key"><i class="state-dot run"></i>Running</span><b>68%</b><div class="state-bar"><i style="width:68%"></i></div></div><div><span class="state-key"><i class="state-dot idle"></i>Idle</span><b>17%</b><div class="state-bar idle-bar"><i style="width:17%"></i></div></div><div><span class="state-key"><i class="state-dot standby"></i>Standby</span><b>10%</b><div class="state-bar standby-bar"><i style="width:10%"></i></div></div><div><span class="state-key"><i class="state-dot off"></i>Off / maintenance</span><b>5%</b><div class="state-bar off-bar"><i style="width:5%"></i></div></div></div><div class="note-box"><b>Research note</b><p>Energy state percentages are illustrative assumptions. Replace them with measured or defensibly estimated operating profiles before reporting research findings.</p></div></article></div>
+        <article class="panel"><div class="panel-head"><div><div class="eyebrow">ENERGY ACCOUNTING</div><h3>Energy model components</h3></div><span class="muted tiny">Model specification</span></div><div class="formula">E<sub>machine</sub> = P<sub>run</sub>T<sub>run</sub> + P<sub>idle</sub>T<sub>idle</sub> + P<sub>standby</sub>T<sub>standby</sub> + E<sub>setup</sub> + E<sub>startup</sub></div><p class="muted">Untuk menggabungkan listrik dan bahan bakar, konversikan semuanya ke satuan energi yang konsisten. 1 kWh = 3.6 MJ.</p></article>
+      </section>
+
+      <section class="page" id="page-optimization">
+        <div class="page-heading"><div><div class="eyebrow">MULTI-OBJECTIVE OPTIMIZATION</div><h1>Optimization <em>center</em></h1><p>Explore the trade-off between production completion time and total energy.</p></div><span class="status-pill"><i></i> NSGA-II concept</span></div>
+        <div class="optimization-intro"><div><div class="eyebrow">OPTIMIZATION OBJECTIVES</div><h2>Two objectives.<br><em>One better system.</em></h2><p>Minimize makespan and total energy while satisfying production, quality, capacity, and delivery constraints.</p></div><div class="objective-cards"><div><span>01</span><b>Minimize makespan</b><small>Hours · lower is better</small></div><div><span>02</span><b>Minimize total energy</b><small>MJ · lower is better</small></div></div></div>
+        <div class="panel optimizer-panel"><div class="panel-head"><div><div class="eyebrow">ALGORITHM CONFIGURATION</div><h3>NSGA-II parameters</h3></div><span class="muted tiny">Demo optimizer</span></div>
+          <div class="parameter-grid"><label>Population size<input type="number" id="popSize" min="10" max="300" value="50"></label><label>Generations<input type="number" id="generations" min="10" max="500" value="100"></label><label>Crossover probability<input type="number" id="crossover" min="0.1" max="1" step="0.05" value="0.9"></label><label>Mutation probability<input type="number" id="mutation" min="0.01" max="1" step="0.01" value="0.1"></label></div>
+          <div class="optimizer-actions"><button class="btn btn-primary" id="runOptimization">✳ Run demo optimization</button><span id="optStatus" class="muted tiny">Ready · illustrative Pareto candidates</span></div>
+        </div>
+        <div class="two-col"><article class="panel"><div class="panel-head"><div><div class="eyebrow">PARETO FRONT</div><h3>Makespan vs energy</h3></div><span class="muted tiny">Illustrative points</span></div><div class="chart-wrap"><canvas id="paretoChart" height="270"></canvas></div></article><article class="panel"><div class="panel-head"><div><div class="eyebrow">CANDIDATE SOLUTIONS</div><h3>Trade-off options</h3></div></div><div class="table-wrap"><table><thead><tr><th>Solution</th><th>Hours</th><th>Energy MJ</th></tr></thead><tbody id="paretoTable"><tr><td>A</td><td>8.0</td><td>540</td></tr><tr><td>B</td><td>8.8</td><td>490</td></tr><tr><td>C</td><td>9.6</td><td>455</td></tr><tr><td>D</td><td>10.5</td><td>430</td></tr></tbody></table></div><div class="note-box"><b>Interpretation</b><p>A Pareto solution is non-dominated: no other candidate is better in both objectives. Select a preferred trade-off based on operational priorities.</p></div></article></div>
+        <div class="disclaimer">Tombol optimasi saat ini menjalankan demonstrasi front-end dengan kandidat ilustratif, bukan algoritma NSGA-II yang telah terhubung ke simulator. Integrasi solver Python/pymoo merupakan tahap pengembangan berikutnya.</div>
+      </section>
+
+      <section class="page" id="page-experiments">
+        <div class="page-heading"><div><div class="eyebrow">RESEARCH WORKBENCH</div><h1>Experiment <em>laboratory</em></h1><p>Design scenarios, document assumptions, and compare system performance.</p></div><span class="date-chip">RESEARCH MODE</span></div>
+        <div class="two-col"><article class="panel"><div class="panel-head"><div><div class="eyebrow">SCENARIO DESIGN</div><h3>Configure experiment</h3></div></div><div class="form-grid"><label>Demand level<select id="expDemand"><option value="80">Low · 80%</option><option value="100" selected>Normal · 100%</option><option value="120">High · 120%</option></select></label><label>Machine downtime<select id="expDown"><option value="2">Low · 2%</option><option value="5" selected>Medium · 5%</option><option value="10">High · 10%</option></select></label><label>Supplier lead time<select id="expLead"><option value="4">Stable · 4 hours</option><option value="8" selected>Moderate · 8 hours</option><option value="12">Delayed · 12 hours</option></select></label><label>Replication count<input type="number" id="replications" min="1" max="500" value="30"></label></div><button class="btn btn-primary full-btn" id="saveScenario">＋ Add scenario</button><div id="scenarioMessage" class="muted tiny"></div></article>
+          <article class="panel"><div class="panel-head"><div><div class="eyebrow">EXPERIMENT PROTOCOL</div><h3>Research checklist</h3></div></div><div class="check-list"><label><input type="checkbox"> Define system boundary</label><label><input type="checkbox"> Document input distributions</label><label><input type="checkbox"> Verify material balance</label><label><input type="checkbox"> Validate against reference data</label><label><input type="checkbox"> Set random seed policy</label><label><input type="checkbox"> Determine replication adequacy</label><label><input type="checkbox"> Compare confidence intervals</label></div></article></div>
+        <article class="panel"><div class="panel-head"><div><div class="eyebrow">SCENARIO REGISTER</div><h3>Saved experiment scenarios</h3></div><button class="text-btn" id="exportScenarios">Export CSV ↓</button></div><div class="table-wrap"><table><thead><tr><th>ID</th><th>Demand</th><th>Downtime</th><th>Lead time</th><th>Replications</th><th>Status</th></tr></thead><tbody id="scenarioRows"><tr><td>SC-001</td><td>100%</td><td>5%</td><td>8 h</td><td>30</td><td><span class="table-status">Draft</span></td></tr></tbody></table></div></article>
+        <div class="disclaimer">Experiment register menyimpan konfigurasi pada sesi browser ini. Untuk penelitian final, simpan raw output, seed, versi model, dan parameter setiap replikasi ke database permanen.</div>
+      </section>
+
+      <section class="page" id="page-data">
+        <div class="page-heading"><div><div class="eyebrow">MODEL INPUTS</div><h1>Data & <em>parameters</em></h1><p>Review the baseline assumptions used by this demonstration interface.</p></div><button class="btn btn-secondary" id="downloadTemplate">↓ Download CSV template</button></div>
+        <article class="panel"><div class="panel-head"><div><div class="eyebrow">MACHINE REGISTER</div><h3>Production equipment</h3></div><span class="muted tiny">Illustrative baseline</span></div><div class="table-wrap"><table><thead><tr><th>Machine</th><th>Process</th><th>Run kW</th><th>Idle kW</th><th>Cycle time</th><th>Capacity</th></tr></thead><tbody><tr><td>M-01</td><td>Material dryer</td><td>8.0</td><td>1.2</td><td>20 min/batch</td><td>3 batch/h</td></tr><tr><td>M-02</td><td>Injection A</td><td>15.0</td><td>2.0</td><td>2.0 min</td><td>30 unit/h</td></tr><tr><td>M-03</td><td>Injection B</td><td>14.0</td><td>1.8</td><td>2.2 min</td><td>27 unit/h</td></tr><tr><td>M-04</td><td>Injection C</td><td>16.0</td><td>2.1</td><td>1.8 min</td><td>33 unit/h</td></tr><tr><td>M-05</td><td>Trimming</td><td>4.0</td><td>0.7</td><td>1.0 min</td><td>60 unit/h</td></tr><tr><td>M-06</td><td>Finishing</td><td>5.0</td><td>0.8</td><td>1.2 min</td><td>50 unit/h</td></tr><tr><td>M-07</td><td>Assembly</td><td>6.0</td><td>0.9</td><td>1.5 min</td><td>40 unit/h</td></tr><tr><td>M-08</td><td>Final process</td><td>4.5</td><td>0.6</td><td>1.0 min</td><td>60 unit/h</td></tr></tbody></table></div></article>
+        <div class="two-col"><article class="panel"><div class="panel-head"><div><div class="eyebrow">MODEL ASSUMPTIONS</div><h3>Baseline assumptions</h3></div></div><ul class="assumption-list"><li>Factory operates one 8-hour shift per day.</li><li>Machine power is represented by operating states.</li><li>Production demand is treated as a scheduled order.</li><li>Quality inspection separates good, rework, and scrap units.</li><li>Supplier and transport delays are scenario inputs.</li><li>All current interface metrics are illustrative demo values.</li></ul></article><article class="panel"><div class="panel-head"><div><div class="eyebrow">DATA QUALITY</div><h3>Before research use</h3></div></div><div class="note-box"><b>Replace demo assumptions</b><p>Gunakan data observasi, spesifikasi mesin, power meter, catatan produksi, dan distribusi. Catat sumber, satuan, periode, serta asumsi untuk setiap parameter.</p></div><div class="note-box blue-note"><b>Reproducibility</b><p>Simpan random seed, versi dataset, konfigurasi eksperimen, dan hasil setiap replikasi agar hasil dapat diulang.</p></div></article></div>
+      </section>
+
+      <section class="page" id="page-about">
+        <div class="page-heading"><div><div class="eyebrow">PROJECT DOCUMENTATION</div><h1>Project <em>information</em></h1><p>Research concept, system boundaries, and implementation roadmap.</p></div></div>
+        <article class="panel about-hero"><div class="eyebrow">RESEARCH PROJECT</div><h2>Green Smart Manufacturing System</h2><p>Pemodelan dan simulasi sistem manufaktur terintegrasi dengan optimasi multiobjektif untuk meminimalkan makespan dan konsumsi energi pada rantai industri.</p></article>
+        <div class="two-col"><article class="panel"><h3>Research objectives</h3><ol class="research-list"><li>Membangun model aliran material dari pemasok hingga distribusi.</li><li>Mengukur konsumsi energi mesin, fasilitas, dan transportasi.</li><li>Mengidentifikasi bottleneck dan sumber pemborosan energi.</li><li>Mengoptimalkan makespan dan total energi dengan NSGA-II.</li><li>Menguji performa melalui validasi dan eksperimen statistik.</li></ol></article><article class="panel"><h3>System boundaries</h3><div class="boundary-list"><span>01 <b>Supplier & inbound</b></span><span>02 <b>Raw material warehouse</b></span><span>03 <b>Manufacturing process</b></span><span>04 <b>Quality & rework</b></span><span>05 <b>Packaging & finished goods</b></span><span>06 <b>Outbound distribution</b></span></div></article></div>
+        <article class="panel"><h3>Implementation roadmap</h3><div class="roadmap"><div><i>01</i><b>Conceptual model</b><small>System boundary, variables, flow</small></div><div><i>02</i><b>Mathematical model</b><small>Material, capacity, energy, objectives</small></div><div><i>03</i><b>Simulation engine</b><small>Discrete-event model and 3D layout</small></div><div><i>04</i><b>Optimization</b><small>Python + pymoo NSGA-II</small></div><div><i>05</i><b>Validation & experiments</b><small>Statistics, replications, sensitivity</small></div></div></article>
+        <div class="disclaimer">Platform ini adalah starter dashboard untuk proyek akademik. Antarmuka tidak mengklaim telah menjadi digital twin tervalidasi atau solver penelitian final.</div>
+      </section>
+
+      <footer class="footer"><span>GREENCORE · GREEN SMART MANUFACTURING</span><span>ACADEMIC SIMULATION PLATFORM <b>v1.0.0</b></span></footer>
+    </main>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
